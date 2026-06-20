@@ -54,7 +54,7 @@ I built this to cover both **Tech Assessment #1 (Frontend)** and **Tech Assessme
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git clone YOUR_REPO
 cd YOUR_REPO
 ```
 
